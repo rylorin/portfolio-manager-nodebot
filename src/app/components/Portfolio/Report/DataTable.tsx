@@ -10,11 +10,11 @@ import {
 import * as React from "react";
 import { LuChevronDown as TriangleDownIcon, LuChevronUp as TriangleUpIcon } from "react-icons/lu";
 
-export interface DataTableProps<Data extends object> {
+export type DataTableProps<Data extends object> = {
   data: Data[];
   columns: ColumnDef<Data, any>[];
   title?: string;
-}
+};
 
 export function DataTable<Data extends object>({ data, columns, title }: DataTableProps<Data>): React.JSX.Element {
   const [sorting, setSorting] = React.useState<SortingState>([]);

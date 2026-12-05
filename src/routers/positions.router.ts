@@ -22,9 +22,9 @@ const _sequelize_logging = (...args: any[]): void => logger.trace(MODULE + ".squ
 
 export const router = express.Router({ mergeParams: true });
 
-interface parentParams {
+type parentParams = {
   portfolioId: number;
-}
+};
 
 const getPrice = (item: Contract): number | null => {
   return item.ask && item.bid ? (item.ask + item.bid) / 2 : item.price ? item.price : item.previousClosePrice;

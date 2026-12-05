@@ -11,9 +11,9 @@ const _sequelize_logging = (...args: any[]): void => logger.trace(MODULE + ".squ
 
 export const router = express.Router({ mergeParams: true });
 
-interface parentParams {
+type parentParams = {
   portfolioId: number;
-}
+};
 
 const prepareOrder = (order: OpenOrder): OrderEntry => {
   return {

@@ -3,7 +3,7 @@ import { type FunctionComponent } from "react";
 import { LuMoon as MoonIcon, LuSun as SunIcon } from "react-icons/lu";
 import { useColorMode, useColorModeValue } from "../ui/color-mode";
 
-interface ColorModeToggleProps {
+type ColorModeToggleProps = {
   /**
    * Margin
    */
@@ -36,7 +36,7 @@ interface ColorModeToggleProps {
    * Hide from given dimension
    */
   hideFrom?: string;
-}
+};
 
 const ColorModeToggle: FunctionComponent<ColorModeToggleProps> = (props) => {
   const { toggleColorMode } = useColorMode();

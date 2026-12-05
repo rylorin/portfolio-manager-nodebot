@@ -4,9 +4,9 @@ import { useNavigation } from "react-router-dom";
 import links from "../../links";
 import NavBar from "./NavBar";
 
-interface LayoutProps {
+type LayoutProps = {
   children: React.ReactNode;
-}
+};
 
 const Layout: FunctionComponent<LayoutProps> = ({ children, ..._rest }): React.ReactNode => {
   const navigation = useNavigation();

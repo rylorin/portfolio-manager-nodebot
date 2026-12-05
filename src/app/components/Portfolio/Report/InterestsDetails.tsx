@@ -10,11 +10,11 @@ import Tooltip from "../../ui/tooltip";
 import { StatementLink } from "../Statement/links";
 import { DataTable } from "./DataTable";
 
-interface Props {
+type Props = {
   theReports: ReportEntry[];
-}
+};
 
-interface InterestDetails {
+type InterestDetails = {
   id: number;
   date: Date;
   country: string;
@@ -22,7 +22,7 @@ interface InterestDetails {
   debit: number;
   withHolding: number;
   description: string;
-}
+};
 
 const columnHelper = createColumnHelper<InterestDetails>();
 

@@ -18,17 +18,17 @@ import Tooltip from "../../ui/tooltip";
 import { StatementLink } from "../Statement/links";
 import { DataTable } from "./DataTable";
 
-interface Props {
+type Props = {
   theReports: ReportEntry[];
-}
+};
 
-interface PnLDetails {
+type PnLDetails = {
   id: number;
   date: Date;
   pnl: number;
   underlying: StatementUnderlyingEntry;
   description: string;
-}
+};
 
 const columnHelper = createColumnHelper<PnLDetails>();
 

@@ -4,7 +4,7 @@ import { formatNumber } from "../../../utils";
 import Number from "../../Number/Number";
 import { useColorModeValue } from "../../ui/color-mode";
 
-export interface TotalEntry {
+export type TotalEntry = {
   id: string;
   expiration: string;
   units: number;
@@ -13,11 +13,11 @@ export interface TotalEntry {
   pnl: number;
   engaged: number;
   risk: number;
-}
+};
 
-interface Props {
+type Props = {
   subTotal: TotalEntry;
-}
+};
 
 const SubTotalRow: FunctionComponent<Props> = ({ subTotal, ..._rest }): React.ReactNode => {
   const bg = useColorModeValue("gray.200", "gray.700");

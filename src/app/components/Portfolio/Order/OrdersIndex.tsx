@@ -5,11 +5,11 @@ import { Form, useLoaderData, useParams } from "react-router-dom";
 import { OrderEntry } from "../../../../routers/";
 import { ordersIndexLoader } from "./loaders";
 
-interface Props {
+type Props = {
   title?: string;
   content?: OrderEntry[];
   currency?: string;
-}
+};
 
 /**
  * Positions list component

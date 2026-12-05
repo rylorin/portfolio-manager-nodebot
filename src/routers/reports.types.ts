@@ -14,47 +14,47 @@ import {
 /**
  * Dididend Summary entry data transfered between frontend and backend
  */
-export interface DididendSummary {
+export type DididendSummary = {
   country: string;
   grossAmountInBase: number;
   taxes: number;
   netAmountInBase: number;
-}
+};
 
 /**
  * Interest Summary entry data transfered between frontend and backend
  */
-export interface InterestsSummary {
+export type InterestsSummary = {
   country: string;
   grossCredit: number;
   netDebit: number;
   withHolding: number;
   netTotal: number;
-}
+};
 
 /**
  * Fees summary
  */
-export interface FeesSummary {
+export type FeesSummary = {
   totalAmountInBase: number;
-}
+};
 
 /**
  * Trades summary
  */
-export interface TradesSummary {
+export type TradesSummary = {
   stocksPnLInBase: number;
   futuresPnLInBase: number;
   optionsPnLInBase: number;
   fopPnlInBase: number;
   bondPnLInBase: number;
   totalPnL: number;
-}
+};
 
 /**
  * Report entry data transfered between frontend and backend
  */
-export interface ReportEntry {
+export type ReportEntry = {
   // portfolioId: number;
   year: number;
   month: number;
@@ -67,4 +67,4 @@ export interface ReportEntry {
   tradesSummary: TradesSummary;
   tradesDetails: (EquityStatementEntry | OptionStatementEntry | BondStatementEntry | CorporateStatementEntry)[];
   otherDetails: StatementEntry[];
-}
+};

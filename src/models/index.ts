@@ -40,11 +40,4 @@ export * from "./tax_statement.model";
 export * from "./trade.model";
 
 export type AnyContract =
-  | Contract
-  | StockContract
-  | OptionContract
-  | BagContract
-  | CashContract
-  | FutureContract
-  | Index
-  | BondContract;
+  Contract | StockContract | OptionContract | BagContract | CashContract | FutureContract | Index | BondContract;

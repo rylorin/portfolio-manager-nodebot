@@ -6,9 +6,9 @@ import Number from "../../Number/Number";
 import { StatementLink } from "../Statement/links";
 import { formatMonth } from "./utils";
 
-interface Props {
+type Props = {
   theReports: ReportEntry[];
-}
+};
 
 type PnlCallback = (ReportEntry) => number;
 

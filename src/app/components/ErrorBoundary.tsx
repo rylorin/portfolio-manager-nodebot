@@ -1,13 +1,13 @@
 import React, { Component, ReactNode } from "react";
 
-interface Props {
+type Props = {
   children: ReactNode;
-}
+};
 
-interface State {
+type State = {
   hasError: boolean;
   error?: Error;
-}
+};
 
 class ErrorBoundary extends Component<Props, State> {
   constructor(props: Props) {

@@ -2,10 +2,10 @@ import { Flex, Text } from "@chakra-ui/react";
 import { default as React } from "react";
 import { DividendStatementEntry } from "../../../../routers/statements.types";
 
-interface Props {
+type Props = {
   portfolioId: number;
   statement: DividendStatementEntry;
-}
+};
 
 const DividendStatementProps = ({ statement, ..._rest }: Props): React.ReactNode => {
   return (

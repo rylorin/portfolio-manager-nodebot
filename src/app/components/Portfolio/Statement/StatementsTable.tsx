@@ -18,11 +18,11 @@ import { TradeLink } from "../Trade/links";
 import { StatementLink } from "./links";
 import StatementsExport from "./StatementsExport";
 
-interface Props {
+type Props = {
   content?: StatementEntry[];
   currency?: string;
   title?: string;
-}
+};
 
 /**
  * Statements list component

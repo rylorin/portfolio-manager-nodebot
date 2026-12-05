@@ -135,7 +135,7 @@ const transactionDescriptionFromElement = (element: any): string => {
   );
 };
 
-interface FlexStatement {
+type FlexStatement = {
   AccountInformation?: any;
   EquitySummaryInBase?: any;
   Trades?: any;
@@ -150,7 +150,7 @@ interface FlexStatement {
   toDate?: string;
   period?: string;
   whenGenerated?: string;
-}
+};
 
 export class ImporterBot extends ITradingBot {
   private token: string;

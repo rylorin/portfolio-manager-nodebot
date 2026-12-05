@@ -5,12 +5,12 @@ import { Select as ChakraSelect, Portal } from "@chakra-ui/react";
 import * as React from "react";
 import { CloseButton } from "./close-button";
 
-type ItemType = { label: string; value: string }; // eslint-disable-line @typescript-eslint/consistent-type-definitions
+type ItemType = { label: string; value: string };
 
-interface SelectTriggerProps extends ChakraSelect.ControlProps {
+type SelectTriggerProps = {
   clearable?: boolean;
   placeholder: string;
-}
+} & ChakraSelect.ControlProps;
 
 export const SelectTrigger = React.forwardRef<HTMLButtonElement, SelectTriggerProps>(
   function SelectTrigger(props, ref) {
@@ -39,11 +39,11 @@ const SelectClearTrigger = React.forwardRef<HTMLButtonElement, ChakraSelect.Clea
   },
 );
 
-interface SelectContentProps extends ChakraSelect.ContentProps {
+type SelectContentProps = {
   portalled?: boolean;
   portalRef?: React.RefObject<HTMLElement>;
   collection: ListCollection;
-}
+} & ChakraSelect.ContentProps;
 
 export const SelectContent = React.forwardRef<HTMLDivElement, SelectContentProps>(function SelectContent(props, ref) {
   const { portalled = true, portalRef, collection, ...rest } = props;
@@ -78,10 +78,10 @@ export const SelectItem = React.forwardRef<HTMLDivElement, ChakraSelect.ItemProp
   );
 });
 
-interface SelectValueTextProps extends Omit<ChakraSelect.ValueTextProps, "children"> {
+type SelectValueTextProps = {
   placeholder: string;
   children?(items: CollectionItem[]): React.ReactNode;
-}
+} & Omit<ChakraSelect.ValueTextProps, "children">;
 
 export const SelectValueText = React.forwardRef<HTMLSpanElement, SelectValueTextProps>(
   function SelectValueText(props, ref) {
@@ -118,9 +118,9 @@ export const SelectRoot = React.forwardRef<HTMLDivElement, ChakraSelect.RootProp
   );
 }) as ChakraSelect.RootComponent;
 
-interface SelectItemGroupProps extends ChakraSelect.ItemGroupProps {
+type SelectItemGroupProps = {
   label: React.ReactNode;
-}
+} & ChakraSelect.ItemGroupProps;
 
 export const SelectItemGroup = React.forwardRef<HTMLDivElement, SelectItemGroupProps>(
   function SelectItemGroup(props, ref) {

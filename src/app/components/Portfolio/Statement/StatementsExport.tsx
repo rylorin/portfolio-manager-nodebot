@@ -3,9 +3,9 @@ import { FunctionComponent, default as React } from "react";
 import { useLoaderData, useParams } from "react-router-dom";
 import { StatementEntry } from "../../../../routers/statements.types";
 
-interface Props {
+type Props = {
   content?: StatementEntry[];
-}
+};
 
 const formatDate = (d: number): string => {
   const date = new Date(d);

@@ -7,8 +7,7 @@ import { ThemeProvider, useTheme } from "next-themes";
 import * as React from "react";
 import { LuMoon, LuSun } from "react-icons/lu";
 
-// eslint-disable-next-line @typescript-eslint/no-empty-object-type
-export interface ColorModeProviderProps extends ThemeProviderProps {}
+export type ColorModeProviderProps = {} & ThemeProviderProps;
 
 export function ColorModeProvider(props: ColorModeProviderProps): React.ReactNode {
   return <ThemeProvider attribute="class" disableTransitionOnChange {...props} />;
@@ -16,11 +15,11 @@ export function ColorModeProvider(props: ColorModeProviderProps): React.ReactNod
 
 export type ColorMode = "light" | "dark";
 
-export interface UseColorModeReturn {
+export type UseColorModeReturn = {
   colorMode: ColorMode;
   setColorMode: (colorMode: ColorMode) => void;
   toggleColorMode: () => void;
-}
+};
 
 export function useColorMode(): UseColorModeReturn {
   const { resolvedTheme, setTheme, forcedTheme } = useTheme();
@@ -45,8 +44,7 @@ export function ColorModeIcon(): React.ReactNode {
   return colorMode === "dark" ? <LuMoon /> : <LuSun />;
 }
 
-// eslint-disable-next-line @typescript-eslint/no-empty-object-type
-interface ColorModeButtonProps extends Omit<IconButtonProps, "aria-label"> {}
+type ColorModeButtonProps = {} & Omit<IconButtonProps, "aria-label">;
 
 export const ColorModeButton = React.forwardRef<HTMLButtonElement, ColorModeButtonProps>(
   function ColorModeButton(props, ref) {

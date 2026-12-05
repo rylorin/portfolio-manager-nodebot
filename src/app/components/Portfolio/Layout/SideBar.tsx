@@ -2,9 +2,9 @@ import { Flex, Stack } from "@chakra-ui/react";
 import React, { FunctionComponent, ReactNode } from "react";
 import MenuItem from "../../Layout/MenuItem";
 
-interface MenuLinksProps {
+type MenuLinksProps = {
   links: Record<string, string>;
-}
+};
 
 const MenuLinks: FunctionComponent<MenuLinksProps> = ({ links }): React.ReactNode => {
   return (
@@ -24,9 +24,9 @@ const MenuLinks: FunctionComponent<MenuLinksProps> = ({ links }): React.ReactNod
   );
 };
 
-interface SideBarContainerProps {
+type SideBarContainerProps = {
   children: ReactNode;
-}
+};
 
 const SideBarContainer: FunctionComponent<SideBarContainerProps> = ({ children, ...rest }): React.ReactNode => {
   return (
@@ -47,11 +47,11 @@ const SideBarContainer: FunctionComponent<SideBarContainerProps> = ({ children, 
   );
 };
 
-interface SideBarProps {
+type SideBarProps = {
   links: Record<string, string>;
   border?: string;
   children: ReactNode;
-}
+};
 
 const SideBar: FunctionComponent<SideBarProps> = ({ links, children, ...rest }): React.ReactNode => {
   // console.log(links);

@@ -2,10 +2,10 @@ import { Link, Text } from "@chakra-ui/react";
 import React, { FunctionComponent, ReactNode } from "react";
 import { Link as RouterLink } from "react-router-dom";
 
-interface MenuItemProps {
+type MenuItemProps = {
   to: string;
   children: ReactNode;
-}
+};
 
 const MenuItem: FunctionComponent<MenuItemProps> = ({ children, to = "/", ...rest }): React.ReactNode => {
   return (

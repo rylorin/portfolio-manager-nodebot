@@ -3,9 +3,9 @@ import React from "react";
 import { TradeEntry } from "../../../../routers/trades.types";
 import Number from "../../Number/Number";
 
-interface Props {
+type Props = {
   item: TradeEntry;
-}
+};
 
 const PerformanceBox = ({ item }: Props): React.ReactNode => {
   return (

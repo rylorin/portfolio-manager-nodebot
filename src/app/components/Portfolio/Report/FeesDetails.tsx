@@ -10,16 +10,16 @@ import { Tooltip } from "../../ui/tooltip";
 import { StatementLink } from "../Statement/links";
 import { DataTable } from "./DataTable";
 
-interface Props {
+type Props = {
   theReports: ReportEntry[];
-}
+};
 
-interface FeesDetails {
+type FeesDetails = {
   id: number;
   date: Date;
   amount: number;
   description: string;
-}
+};
 
 const columnHelper = createColumnHelper<FeesDetails>();
 

@@ -11,7 +11,7 @@ import {
 import { TradeStatus, TradeStrategy } from "../models/types";
 
 // `type` required instead of `interface` otherwise `Formik` complains about `JsonObject` incompatibility
-// eslint-disable-next-line @typescript-eslint/consistent-type-definitions
+
 export type VirtualPositionEntry = {
   id: number;
   openDate: number;
@@ -31,7 +31,7 @@ export type VirtualPositionEntry = {
 /**
  * Trade entry data transfered between frontend and backend
  */
-export interface TradeEntry0 {
+export type TradeEntry0 = {
   /** unique trade id */
   id: number;
   portfolio_id: number;
@@ -56,7 +56,7 @@ export interface TradeEntry0 {
   unrlzdPnl: number | undefined;
   apy: number | undefined;
   virtuals: VirtualPositionEntry[] | undefined;
-}
+};
 
 export type TradeEntry = Omit<
   Attributes<Trade>,
@@ -83,21 +83,21 @@ export type TradeEntry = Omit<
   virtuals: VirtualPositionEntry[] | undefined;
 };
 
-export interface TradeMonthlySynthesysEntry {
+export type TradeMonthlySynthesysEntry = {
   count: number;
   success: number;
   duration: number;
   min: number;
   max: number;
   total: number;
-}
+};
 export type TradeMonthlyRow = Record<"string", TradeMonthlySynthesysEntry>;
 export type TradeMonthlySynthesys = Record<"string", TradeMonthlyRow>;
-export interface TradeSynthesys {
+export type TradeSynthesys = {
   open: TradeEntry[];
   byMonth: TradeMonthlySynthesys;
-}
-export interface OpenTradesWithPositions {
+};
+export type OpenTradesWithPositions = {
   trades: TradeEntry[];
   positions: (PositionEntry | OptionPositionEntry)[];
-}
+};

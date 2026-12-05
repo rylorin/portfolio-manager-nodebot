@@ -1,12 +1,12 @@
 import { ContractEntry, OptionContractEntry } from "./";
 
-export interface SynthesysEntry {
+export type SynthesysEntry = {
   stocks: number;
   options: number;
   dividends: number;
   interests: number;
   total: number;
-}
+};
 export type StatementsSynthesysEntries = Record<"string", SynthesysEntry>;
 
 export type StatementUnderlyingEntry = ContractEntry;
@@ -14,7 +14,7 @@ export type StatementUnderlyingEntry = ContractEntry;
 export type StatementUnderlyingOption = ContractEntry & OptionContractEntry;
 
 // `type` required instead of `interface` otherwise `Formik` complains about `JsonObject` incompatibility
-// eslint-disable-next-line @typescript-eslint/consistent-type-definitions
+
 export type BaseStatement = {
   id: number;
   transactionId: number;

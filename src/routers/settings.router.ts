@@ -10,9 +10,9 @@ const _sequelize_logging = (...args: any[]): void => logger.trace(MODULE + ".squ
 
 const router = express.Router({ mergeParams: true });
 
-interface parentParams {
+type parentParams = {
   portfolioId: number;
-}
+};
 
 /**
  * Create a setting

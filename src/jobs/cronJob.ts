@@ -4,7 +4,7 @@ export abstract class CronJob {
   protected isRunning = false;
   protected lastExecution: Date | null = null;
   protected cronJob: ScheduledTask | null = null;
-  public name: string = "CronJob";
+  public name = "CronJob";
 
   constructor(schedule = "* * * * *") {
     this.cronJob = cron.createTask(
@@ -84,8 +84,8 @@ export abstract class CronJob {
   }
 }
 
-export interface JobResult {
+export type JobResult = {
   success: boolean;
   message: string;
   executionTime: number; // in milliseconds
-}
+};

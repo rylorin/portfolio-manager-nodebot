@@ -11,7 +11,7 @@ import { SelectContent, SelectRoot, SelectTrigger, toArray } from "../../ui/sele
 import { tradeStatus2String, tradeStrategy2String } from "./utils";
 
 type Props = Record<string, never>;
-type ItemType = { label: string; value: string }; // eslint-disable-line @typescript-eslint/consistent-type-definitions
+type ItemType = { label: string; value: string };
 
 const TradeEdit: FunctionComponent<Props> = ({ ..._rest }): React.ReactNode => {
   const thisTrade = useLoaderData() as TradeEntry;

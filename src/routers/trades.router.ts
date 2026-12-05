@@ -21,9 +21,9 @@ const sequelize_logging = (...args: any[]): void => logger.trace(MODULE + ".sque
 
 const router = express.Router({ mergeParams: true });
 
-interface parentParams {
+type parentParams = {
   portfolioId: number;
-}
+};
 
 /* +++++ Routes +++++ */
 

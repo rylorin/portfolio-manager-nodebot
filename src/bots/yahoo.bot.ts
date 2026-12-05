@@ -16,13 +16,13 @@ const YAHOO_PRICE_AGE: number = parseInt(process.env.YAHOO_PRICE_FREQ || "60") |
 const BATCH_SIZE_YAHOO_PRICE: number = parseInt(process.env.BATCH_SIZE_YAHOO_PRICE || "512") || 512; // units
 const NO_RISK_INTEREST_RATE: number = parseFloat(process.env.NO_RISK_INTEREST_RATE || "0.045") || 0.025; // as of 2022-07-28
 
-interface MappedQuote {
+type MappedQuote = {
   contract: Contract;
   symbol: string;
   quote?: Quote;
-}
+};
 
-interface Row {
+type Row = {
   price: number | null;
   ask: number | null;
   bid: number | null;
@@ -30,7 +30,7 @@ interface Row {
   fiftyTwoWeekLow: number | null;
   fiftyTwoWeekHigh: number | null;
   updatedAt: Date;
-}
+};
 
 export class YahooUpdateBot extends ITradingBot {
   private readonly name = "YahooUpdateBot";

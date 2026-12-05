@@ -33,27 +33,27 @@ enum LongShort {
   Short = "S",
 }
 
-interface OptionsEval {
+type OptionsEval = {
   units: number;
   value: number;
   engaged: number;
-}
+};
 
-interface OptionsEval2 {
+type OptionsEval2 = {
   stocks: OptionsEval;
   [OptionType.Put]: OptionsEval;
   [OptionType.Call]: OptionsEval;
-}
+};
 
-interface PositionsEval {
+type PositionsEval = {
   [LongShort.Long]: OptionsEval2;
   [LongShort.Short]: OptionsEval2;
-}
+};
 
-interface OrdersEval {
+type OrdersEval = {
   [OrderAction.BUY]: OptionsEval2;
   [OrderAction.SELL]: OptionsEval2;
-}
+};
 
 export class TradeBot extends ITradingBot {
   timer: NodeJS.Timeout;

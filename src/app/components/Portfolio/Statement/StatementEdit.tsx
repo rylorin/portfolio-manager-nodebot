@@ -24,7 +24,7 @@ import { statementTypeToString } from "../Trade/utils";
 
 type Props = Record<string, never>;
 
-type ItemType = { label: string; value: string }; // eslint-disable-line @typescript-eslint/consistent-type-definitions
+type ItemType = { label: string; value: string };
 
 /**
  * Statements list component

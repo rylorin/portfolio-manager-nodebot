@@ -7,10 +7,10 @@ import ColorModeToggle from "../ColorModeToggle/ColorModeToggle";
 import SpinningLogo from "../SpinningLogo/SpinningLogo";
 import MenuItem from "./MenuItem";
 
-interface NavBarProps {
+type NavBarProps = {
   links: Record<string, string>;
   as: string;
-}
+};
 
 const NavBar: FunctionComponent<NavBarProps> = ({ links, ...rest }): React.ReactNode => {
   const [isOpen, setIsOpen] = React.useState(false);
@@ -31,10 +31,10 @@ const NavBar: FunctionComponent<NavBarProps> = ({ links, ...rest }): React.React
   );
 };
 
-interface MenuToggleProps {
+type MenuToggleProps = {
   isOpen: boolean;
   toggle: () => void;
-}
+};
 
 const MenuToggle: FunctionComponent<MenuToggleProps> = ({ toggle, isOpen }): React.ReactNode => {
   return (
@@ -52,10 +52,10 @@ const MenuToggle: FunctionComponent<MenuToggleProps> = ({ toggle, isOpen }): Rea
   );
 };
 
-interface MenuLinksProps {
+type MenuLinksProps = {
   links: Record<string, string>;
   isOpen: boolean;
-}
+};
 
 const MenuLinks: FunctionComponent<MenuLinksProps> = ({ links, isOpen }): React.ReactNode => {
   return (
@@ -76,9 +76,9 @@ const MenuLinks: FunctionComponent<MenuLinksProps> = ({ links, isOpen }): React.
   );
 };
 
-interface NavBarContainerProps {
+type NavBarContainerProps = {
   children: ReactNode;
-}
+};
 
 const NavBarContainer: FunctionComponent<NavBarContainerProps> = ({ children, ...rest }): React.ReactNode => {
   return (

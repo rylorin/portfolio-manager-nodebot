@@ -12,10 +12,10 @@ type ItemRowType = OptionPositionEntry | TotalEntry;
 
 type PositionsIndexProps = Record<string, never>;
 
-interface DataRowProps {
+type DataRowProps = {
   portfolioId: number;
   item: ItemRowType;
-}
+};
 
 const compareItems = (a: OptionPositionEntry, b: OptionPositionEntry): number => {
   let result: number;

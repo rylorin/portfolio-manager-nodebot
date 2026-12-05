@@ -17,11 +17,11 @@ import { ContractLink } from "../Contract/links";
 import { PositionLink } from "./links";
 import { comparePositions } from "./utils";
 
-interface Props {
+type Props = {
   title?: string;
   content?: PositionEntry[];
   currency?: string;
-}
+};
 
 /**
  * Positions list component

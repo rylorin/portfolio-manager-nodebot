@@ -6,9 +6,9 @@ import PositionsTable from "../Position/PositionsTable";
 import StatementsTable from "../Statement/StatementsTable";
 import TradesTable from "../Trade/ClosedTradesTable";
 
-interface Props {
+type Props = {
   thisContract: ContractEntry;
-}
+};
 
 /**
  * Statements list component

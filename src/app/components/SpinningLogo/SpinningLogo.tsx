@@ -2,7 +2,7 @@ import { Image } from "@chakra-ui/react";
 import React, { FunctionComponent } from "react";
 import styles from "./SpinningLogo.module.css";
 
-export interface SpinningLogoProps {
+export type SpinningLogoProps = {
   /**
    * Source URL
    */
@@ -19,7 +19,7 @@ export interface SpinningLogoProps {
    * Height
    */
   h?: string;
-}
+};
 
 const SpinningLogo: FunctionComponent<SpinningLogoProps> = ({ src, ...rest }): React.ReactNode => (
   <Image src={src} className={styles["App-logo"]} {...rest} />

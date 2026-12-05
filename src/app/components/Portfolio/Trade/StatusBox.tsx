@@ -6,9 +6,9 @@ import { formatNumber } from "../../../utils";
 import Tooltip from "../../ui/tooltip";
 import { tradeStatus2String } from "./utils";
 
-interface Props {
+type Props = {
   item: TradeEntry;
-}
+};
 
 const statusBadgetColor = (status: TradeStatus): string => {
   switch (status) {

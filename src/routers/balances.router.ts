@@ -7,9 +7,9 @@ const MODULE = "StatementsRouter";
 
 const router = express.Router({ mergeParams: true });
 
-interface parentParams {
+type parentParams = {
   portfolioId: number;
-}
+};
 
 /**
  * List all balances

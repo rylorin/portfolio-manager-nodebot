@@ -12,9 +12,9 @@ import { cspStrategy2String, strategy2String } from "../../../../models/setting.
 import Number from "../../Number/Number";
 import { SettingLink } from "./links";
 
-interface Props {
+type Props = {
   content?: SettingEntry[];
-}
+};
 
 /**
  * Statements list component
